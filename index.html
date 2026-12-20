@@ -1,370 +1,155 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Sriraj Rajkumar — Humanise Design</title>
-  <meta name="description" content="Portfolio of Sriraj Rajkumar — designing for presence, movement, and perception across VR, AR, spatial audio, and motion." />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Doto:wght@400..900&family=Fredoka:wght@300..600&family=Bricolage+Grotesque:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sriraj Rajkumar — XR / Spatial Product Designer</title>
+<meta name="description" content="Portfolio of Sriraj Rajkumar, a product designer specialising in XR — AR, VR, multimodal interaction and UX/UI — based in the United States.">
+<link rel="canonical" href="https://srirajportfolio.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Sriraj Rajkumar — XR / Spatial Product Designer">
+<meta property="og:description" content="Portfolio of Sriraj Rajkumar, a product designer specialising in XR — AR, VR, multimodal interaction and UX/UI — based in the United States.">
+<meta property="og:url" content="https://srirajportfolio.com/">
+<meta property="og:image" content="https://srirajportfolio.com/assets/img/hero-portrait.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+<link rel="preload" href="/assets/fonts/neutral-sans-variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chivo+Mono:wght@300;400&family=Inter:opsz,wght@14..32,500..700&family=Schibsted+Grotesk:wght@500;700&display=swap">
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=switzer@400,500,600,700&display=swap">
+<link rel="stylesheet" href="/assets/css/site.css?v=20261220">
+<script>document.documentElement.classList.add('js')</script>
+<script src="/assets/js/site.js?v=20261220" defer></script>
 </head>
-
-<!--
-  ============================================================================
-    HOW TO EDIT THIS SITE  (no coding needed)
-  ============================================================================
-  • To change WORDS: find the text below and type over it. Only edit text that
-    sits BETWEEN a ">" and a "<".  Example:
-        <h2 class="project-title">Old title</h2>
-                                  ^^^^^^^^^ change only this part
-  • To change a PHOTO: put your new image in the "assets" folder and give it the
-    SAME file name as the one it replaces (e.g. coffee.jpg). Keep the same file
-    type (.jpg or .png). Tall photos work best for the interest cards.
-  • To change your EMAIL: edit it in TWO places in the footer near the bottom —
-    the visible text AND the part that says data-email="...".
-  • To change SOCIAL LINKS: in the footer, put your profile web address inside
-    the href="#"  (e.g. href="https://linkedin.com/in/you").
-  • DO NOT edit styles.css or script.js unless you want to change colors/layout.
-  • After editing, just save this file and refresh the page in your browser.
-  ============================================================================
--->
-
 <body>
-  <!-- ===== NAV ===== -->
-  <header class="nav" id="top">
-    <a href="#top" class="brand">SRIRAJ RAJKUMAR</a>
-    <nav class="nav-links">
-      <a href="#work">WORK</a>
-      <a href="#about">ABOUT</a>
-      <a href="#contact">CONTACT</a>
-      <a href="https://drive.google.com/uc?export=download&id=1I-_ddWc3faunND-kMBUzSVeTYpj6YwRU" target="_blank" rel="noopener">RESUME</a>
-    </nav>
-  </header>
-
-  <!-- ===== HERO ===== -->
-  <div class="hero-intro-wrap">
-  <section class="hero">
-    <!-- Spline 3D scene goes here. Export your scene from Spline (Export → Viewer / Code)
-         and paste the .splinecode URL into the `url` attribute below, then uncomment it.
-         Community scene: https://app.spline.design/community/file/173ec89d-5781-4972-88dc-641e8e72ff35 -->
-    <!-- <script type="module" src="https://unpkg.com/@splinetool/viewer/build/spline-viewer.js"></script>
-    <spline-viewer class="hero-spline" url="PASTE_YOUR_SCENE.splinecode"></spline-viewer> -->
-    <div class="hero-fallback" aria-hidden="true"></div>
-    <div class="hero-rects" id="heroRects" aria-hidden="true">
-      <span class="hero-rect hero-rect-lg hero-rect-purple" style="left:9.375%;  top:19.78%;"></span>
-      <span class="hero-rect hero-rect-lg hero-rect-gray"   style="left:73.82%; top:19.78%;"></span>
-      <span class="hero-rect hero-rect-lg hero-rect-purple" style="left:40.21%; top:19.78%;"></span>
-      <span class="hero-rect hero-rect-sm hero-rect-orange" style="left:25.63%; top:25.11%;"></span>
-      <span class="hero-rect hero-rect-sm hero-rect-orange" style="left:49.24%; top:29.56%;"></span>
-      <span class="hero-rect hero-rect-lg hero-rect-gray"   style="left:18.68%; top:38.33%;"></span>
-      <span class="hero-rect hero-rect-lg hero-rect-purple" style="left:85.56%; top:40.0%;"></span>
-      <span class="hero-rect hero-rect-lg hero-rect-gray"   style="left:64.58%; top:54.67%;"></span>
-      <span class="hero-rect hero-rect-sm hero-rect-purple" style="left:83.75%; top:61.0%;"></span>
-      <span class="hero-rect hero-rect-sm hero-rect-purple" style="left:49.24%; top:62.89%;"></span>
-      <span class="hero-rect hero-rect-lg hero-rect-purple" style="left:18.54%; top:65.33%;"></span>
-      <span class="hero-rect hero-rect-lg hero-rect-orange" style="left:67.64%; top:79.44%;"></span>
-    </div>
-    <h1 class="hero-title sr-only">Spatial Design</h1>
-    <div class="hero-content">
-      <div class="hero-particle-text" id="heroParticleText" aria-hidden="true">
-        <canvas></canvas>
-      </div>
-      <div class="hero-subtitle">
-        <p class="hero-subtitle-title">XR/Spatial Product Designer</p>
-        <p class="hero-subtitle-sub">AR, VR, &amp; Multimodal Interaction, Gen-AI UX/UI</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===== INTRO / ABOUT  (edit the sentences below) ===== -->
-  <section class="intro">
-    <div class="intro-card">
-      <p class="intro-lead">Design that doesn’t just respond — it feels like it belongs there.</p>
-      <p class="intro-line">You can tell when something has been designed around you, rather than simply placed in front of you.</p>
-      <p class="intro-line">That’s what I’m interested in now — designing for presence, movement, and perception, not just what someone sees on a screen.</p>
-      <p class="intro-line">From VR and AR to spatial audio and motion, every project is another attempt to make digital experiences feel a little more human.</p>
-      <p class="intro-sign">Sriraj Rajkumar</p>
-    </div>
-  </section>
+<header class="nav nav--intro">
+  <div class="nav__bar">
+    <a class="logo" href="/" aria-label="Sriraj — home">Sriraj.®</a>
+    <nav class="nav__links" aria-label="Main"><a class="mlink" href="/projects/"><span>Projects</span><span aria-hidden="true">Projects</span></a><a class="mlink" href="/about/"><span>About</span><span aria-hidden="true">About</span></a><a class="mlink" href="/contact/"><span>Contact</span><span aria-hidden="true">Contact</span></a></nav>
+    <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
   </div>
+</header>
+<div class="menu" id="menu">
+  <nav class="menu__main" aria-label="Mobile"><a href="/" data-stagger style="--i:0">Home</a><a href="/projects/" data-stagger style="--i:1">Projects</a><a href="/about/" data-stagger style="--i:2">About</a><a href="/contact/" data-stagger style="--i:3">Contact</a></nav>
+  <div class="menu__social"><a href="https://www.x.com/sriraj167" target="_blank" rel="noopener" data-stagger style="--i:5">X</a><a href="https://www.behance.net/Sriraj07" target="_blank" rel="noopener" data-stagger style="--i:6">Behance</a><a href="https://www.linkedin.com/in/sriraj-rajkumar" target="_blank" rel="noopener" data-stagger style="--i:7">LinkedIn</a><a href="https://www.instagram.com/xr_explorer" target="_blank" rel="noopener" data-stagger style="--i:8">Instagram</a></div>
+  <div class="menu__contact">
+    <a href="mailto:sriraj1997@gmail.com" data-stagger style="--i:9">sriraj1997@gmail.com</a>
+    <a href="https://drive.google.com/uc?export=download&amp;id=1I-_ddWc3faunND-kMBUzSVeTYpj6YwRU" target="_blank" rel="noopener" data-stagger style="--i:10">Download Resume</a>
+  </div>
+</div>
 
-  <!-- ===== WORK ===== -->
-  <main id="work">
+<main>
+<section class="hero" aria-label="Introduction">
+  <div class="hero__photo"><img src="/assets/img/hero-portrait.webp" alt="Sriraj Rajkumar smiling with arms open in a snowy forest" width="1400" height="788" fetchpriority="high"></div>
+  <h1 class="hero__name"><span>Sriraj</span><span>Rajkumar</span></h1>
+  <div class="hero__about body-s"><p>AR, VR, Multimodal Interaction, UX and UI</p><p>Based in United States. Open to opportunities any location in US.</p></div>
+  <div class="hero__tags label"><span>Spatial Design</span><span>XR Product Designer</span></div>
+</section>
 
-    <!-- Project 1 -->
-    <section class="project">
-      <span class="project-year">2025 – 2026</span>
-      <h2 class="project-title">Virtual Insomnia Patient - VR Therapy Experience</h2>
-      <p class="project-body">Designed a VR Therapy Experience and Clinical Feedback Loop framework, turning high-stakes therapy sessions into measurable growth. A glimpse of what’s shaping how new therapists train — more in development.</p>
-      <div class="mini-cards">
-        <div class="stats">
-          <div class="stat"><span class="stat-num">65%</span><span class="stat-label">Higher task performance</span><span class="stat-cap">Measured across Gen-AI immersive interfaces</span></div>
-          <div class="stat"><span class="stat-num">50%</span><span class="stat-label">Faster component development</span><span class="stat-cap">Enabled by a scalable XR design system</span></div>
-          <div class="stat"><span class="stat-num">6 hrs/week</span><span class="stat-label">Saved in sprint planning</span><span class="stat-cap">Validated through structured documentation</span></div>
-        </div>
-      </div>
-      <div class="fig-carousel" data-fig-carousel>
-        <div class="fig-carousel-head">
-          <div class="fc-nav">
-            <button class="fc-arrow prev" aria-label="Scroll projects left" type="button">&#8249;</button>
+<section class="section intro" aria-label="Intro">
+  <div class="wrap">
+    <p class="label" data-appear>[Intro]</p>
+    <p class="reveal-text">I design experiences rooted in user research and validated through working prototypes. I integrate AI workflows to prototype faster and ship with confidence.</p>
+    <a class="btn-link" href="/about/" data-appear="sm">More about me</a>
+  </div>
+</section>
 
-            <button class="fc-arrow next" aria-label="Scroll projects right" type="button">&#8250;</button>
-          </div>
-        </div>
-        <div class="fig-carousel-track">
-          <div class="fc-pair">
-            <div class="fc-slide fc-small"><img src="assets/p1-img1.jpg" alt="Home office where the VR therapy experience was designed" loading="lazy" /></div>
-            <div class="fc-slide fc-small">
-              <img src="assets/p1-img2.jpg" alt="Virtual patient rendered for the VR therapy experience" loading="lazy" />
-              <p class="fc-caption">Virtual Patient in VR Therapy Experience.</p>
-            </div>
-          </div>
-          <div class="fc-slide fc-big">
-            <img src="assets/p1-big-therapy.jpg" alt="Therapy room environment designed in Unreal Engine 5" loading="lazy" />
-            <p class="fc-caption">Designed this therapy room in Unreal Engine 5.</p>
-          </div>
-          <div class="fc-pair">
-            <div class="fc-slide fc-small">
-              <img src="assets/p1-img4.jpg" alt="Recording and mixing audio for the virtual patient" loading="lazy" />
-              <p class="fc-caption">Record, Edit and Mix Audio of Both Virtual Patient.</p>
-            </div>
-            <div class="fc-slide fc-small">
-              <img src="assets/p1-img5.jpg" alt="Editing facial capture animation for the virtual patient in Unreal Engine 5" loading="lazy" />
-              <p class="fc-caption">Editing Animation of the Virtual Patient in UE5</p>
-            </div>
-          </div>
-          <div class="fc-slide fc-tall">
-            <img src="assets/p1-tall.jpg" alt="Facial motion-capture rig applied to the virtual patient in Unreal Engine 5" loading="lazy" />
-          </div>
-          <div class="fc-slide fc-big">
-            <img src="assets/p1-big-ue5editor.jpg" alt="Unreal Engine 5 editor showing the virtual patient's facial animation" loading="lazy" />
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Project 2 -->
-    <section class="project">
-      <span class="project-year">2026</span>
-      <h2 class="project-title">AR Guided Vascular Access</h2>
-      <p class="project-body">Designed to turn a patient’s own vascular imaging into real-time, on-body guidance for safer self-cannulation. Sole designer on a $500K+ R&D initiative; more of this work is still taking shape behind the scenes.</p>
-      <div class="mini-cards">
-        <div class="stats">
-          <div class="stat"><span class="stat-num">$500K+</span><span class="stat-label">Funding secured</span><span class="stat-cap">For AR-guided vascular access</span></div>
-          <div class="stat"><span class="stat-num">65%</span><span class="stat-label">Higher task accuracy</span><span class="stat-cap">Validated through clinician testing</span></div>
-          <div class="stat"><span class="stat-num">7</span><span class="stat-label">Clinicians tested</span><span class="stat-cap">Across 2 rounds of usability testing</span></div>
-        </div>
-      </div>
-      <div class="fig-carousel" data-fig-carousel>
-        <div class="fig-carousel-head">
-          <div class="fc-nav">
-            <button class="fc-arrow prev" aria-label="Scroll projects left" type="button">&#8249;</button>
-
-            <button class="fc-arrow next" aria-label="Scroll projects right" type="button">&#8250;</button>
-          </div>
-        </div>
-        <div class="fig-carousel-track fc-track-captioned">
-          <div class="fc-item" style="--ar: 1.7769; --h: 520px; margin-inline: auto;">
-            <div class="fc-item-media">
-              <img src="assets/p2-home-infusion.png" alt="AR home infusion assist: vein guidance, needle alignment and caregiver video overlaid on a patient's forearm" loading="lazy" />
-            </div>
-            <p class="fc-item-caption"><strong>Vein identified.</strong> The headset locates the cephalic vein and confirms it's ready to guide the injection.<br><strong>Vein mapping.</strong> A live AR overlay maps the vein beneath the skin directly from the phone's camera feed.<br><strong>Guided injection.</strong> The app overlays real-time guidance, walking the injection to the mapped vein.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Project 3 -->
-    <section class="project">
-      <span class="project-year">2025</span>
-      <h2 class="project-title">AR Journalism App - Mati Greece Fire</h2>
-      <p class="project-body">An experimental AR journalism app bringing news into the real world. It overlays contextual data, multimedia, and interactive stories onto real-world scenes for a more immersive, spatial experience.</p>
-      <div class="mini-cards">
-        <div class="stats">
-          <div class="stat"><span class="stat-num">$485K</span><span class="stat-label">Secured in funding</span><span class="stat-cap">Backed by stakeholder and investor approval</span></div>
-          <div class="stat"><span class="stat-num">Cause-driven</span><span class="stat-label">Built to fight news avoidance</span><span class="stat-cap">Focused on younger audiences</span></div>
-          <div class="stat"><span class="stat-num">Spatial UX</span><span class="stat-label">Interactive storytelling</span><span class="stat-cap">Tested through mobile AR prototypes</span></div>
-        </div>
-      </div>
-      <div class="fig-carousel" data-fig-carousel>
-        <div class="fig-carousel-head">
-          <div class="fc-nav">
-            <button class="fc-arrow prev" aria-label="Scroll projects left" type="button">&#8249;</button>
-
-            <button class="fc-arrow next" aria-label="Scroll projects right" type="button">&#8250;</button>
-          </div>
-        </div>
-        <div class="fig-carousel-track fc-track-captioned">
-          <div class="fc-item p3-home">
-            <div class="fc-item-media"><img src="assets/p3-home-screen.png" alt="Home screen with aerial 3D map of Mati, Greece and survivor story cards" loading="lazy" /></div>
-            <p class="fc-item-caption"><strong>Home screen blends live AR</strong><br>An aerial 3D map of Mati, Greece with survivor experiences story cards up top, articles in simple 4-tab nav.</p>
-          </div>
-          <div class="fc-item p3-ar">
-            <div class="fc-item-media"><img src="assets/p3-ar-storytelling.png" alt="AR storytelling flow across three phone screens" loading="lazy" /></div>
-            <p class="fc-item-caption"><strong>AR Storytelling:</strong> Point your phone at any flat surface and Mati, Greece rises up in 3D beneath you. Tap into someone's story and it's like they're standing right there, telling you what happened, in their own space.</p>
-          </div>
-          <div class="fc-item p3-ue5">
-            <div class="fc-item-media"><img src="assets/p3-ue5-fire.png" alt="Mati Greece Fire scene rendered in Unreal Engine 5" loading="lazy" /></div>
-            <p class="fc-item-caption"><strong>Designed Mati Greece Fire in Unreal Engine 5</strong></p>
-          </div>
-          <div class="fc-item p3-timeline">
-            <div class="fc-item-media"><img src="assets/p3-timeline.png" alt="Timeline interaction across three phone screens showing the Greece fire event, from first sighting to spread across Mati" loading="lazy" /></div>
-            <p class="fc-item-caption"><strong>Timeline Interaction:</strong> Slide through timeline of the entire event of Greece Mati Fire.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Project: New York City Subway App -->
-    <section class="project">
-      <span class="project-year">2021</span>
-      <h2 class="project-title">New York City Subway App</h2>
-      <p class="project-body">Started in 2021 as an exploration of contactless payments and mobile navigation, this project evolved into an AR-powered spatial wayfinding concept in 2026, reimagining how commuters find subway entrances, navigate complex stations, and reach the right platform with confidence.</p>
-      <div class="mini-cards">
-        <div class="stats">
-          <div class="stat"><span class="stat-num">AR</span><span class="stat-label">Spatial<br>Wayfinding</span><span class="stat-cap">Contextual, real-world navigation guidance.</span></div>
-          <div class="stat"><span class="stat-num">A &rarr; B</span><span class="stat-label">Effortless<br>Commuting</span><span class="stat-cap">Helps to navigate unfamiliar subway stations.</span></div>
-          <div class="stat"><span class="stat-num">UX</span><span class="stat-label">Human-<br>Centered Design</span><span class="stat-cap">Simplifying navigation clarity and confidence.</span></div>
-        </div>
-      </div>
-      <div class="fig-carousel" data-fig-carousel>
-        <div class="fig-carousel-head">
-          <div class="fc-nav">
-            <button class="fc-arrow prev" aria-label="Scroll projects left" type="button">&#8249;</button>
-
-            <button class="fc-arrow next" aria-label="Scroll projects right" type="button">&#8250;</button>
-          </div>
-        </div>
-        <div class="fig-carousel-track fc-track-nyc">
-          <div class="fc-slide fc-nyc-wide">
-            <div class="fc-nyc-wide-inner">
-              <img src="assets/nyc-ar-screens.jpg" alt="Subway app AR wayfinding flow across three phones: AR Camera, turn right and walk 200m on 23rd Street, and go down two levels at 23 Street Station" loading="lazy" />
-            </div>
-          </div>
-          <div class="fc-slide fc-nyc-wide">
-            <div class="fc-nyc-wide-inner">
-              <img src="assets/nyc-app-screens.jpg" alt="Subway app screens: station arrival, map, notifications, home with cards, payment confirmation, Metro Card balance, Times Square recommendations and search" loading="lazy" />
-            </div>
-          </div>
-          <div class="fc-nyc-pair">
-            <div class="fc-slide">
-              <img src="assets/nyc-trips-card.jpg" onerror="this.onerror=null;this.src='assets/nyc-trips-card.png'" alt="Subway app home screen: My Trips with the 30-day unlimited ride and Travel Recommendations" loading="lazy" />
-            </div>
-            <div class="fc-slide">
-              <img src="assets/nyc-map-card.jpg" onerror="this.onerror=null;this.src='assets/nyc-map-card.png'" alt="Subway app map screen showing the subway map and the next train at this station" loading="lazy" />
-            </div>
-          </div>
-          <div class="fc-slide fc-nyc-wide">
-            <div class="fc-nyc-wide-inner">
-              <img src="assets/nyc-ui-components.jpg" onerror="this.onerror=null;this.src='assets/nyc-ui-components.png'" alt="Subway app UI components: buttons, cards, forms, map and onboarding elements" loading="lazy" />
-            </div>
-          </div>
-          <div class="fc-slide fc-nyc-wide fc-nyc-wf">
-            <div class="fc-nyc-wide-inner">
-              <img src="assets/nyc-wireframes.jpg" onerror="this.onerror=null;this.src='assets/nyc-wireframes.png'" alt="Wireframes: login/signup and verify, home, travel recommendation, maps and tap-to-go success screens" loading="lazy" />
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Project 4 -->
-    <section class="project">
-      <span class="project-year">2024 - 2025</span>
-      <h2 class="project-title">NextGen Badge - VR Police Training Simulation</h2>
-      <p class="project-body">A scenario-driven VR training experience built around spatial interaction, realistic 3D environments, and real-time decision-making for high-pressure police training scenarios.</p>
-      <div class="mini-cards">
-        <div class="stats">
-          <div class="stat"><span class="stat-num">45</span><span class="stat-label">Police officers trained in Virtual Reality</span><span class="stat-cap">Minneapolis Police Department</span></div>
-          <div class="stat"><span class="stat-num">40%</span><span class="stat-label">Higher engagement &amp; knowledge retention</span><span class="stat-cap">Measured through post-training assessments</span></div>
-          <div class="stat"><span class="stat-num">65%</span><span class="stat-label">Improvement in situational readiness</span><span class="stat-cap">Based on scenario-based performance scores</span></div>
-        </div>
-      </div>
-      <div class="fig-carousel" data-fig-carousel>
-        <div class="fig-carousel-head">
-          <div class="fc-nav">
-            <button class="fc-arrow prev" aria-label="Scroll projects left" type="button">&#8249;</button>
-
-            <button class="fc-arrow next" aria-label="Scroll projects right" type="button">&#8250;</button>
-          </div>
-        </div>
-        <div class="fig-carousel-track">
-          <div class="fc-slide fc-big">
-            <img src="assets/p4-officer.jpg" alt="NextGen Badge — traffic-stop conversation between officer and driver" loading="lazy" />
-            <p class="fc-caption"><strong>Traffic Stop Scenario:</strong> A cop enquiring a person and running through their driver license.</p>
-          </div>
-          <div class="fc-pair">
-            <div class="fc-slide fc-small"><img src="assets/p4-scenario.png" alt="NextGen Badge — training scenario environment design" loading="lazy" /></div>
-            <div class="fc-slide fc-small"><img src="assets/p4-precinct.jpg" alt="NextGen Badge — precinct street block environment" loading="lazy" /></div>
-          </div>
-          <div class="fc-slide fc-big">
-            <img src="assets/p4-approach.jpg" alt="NextGen Badge — officer approaching the stopped vehicle" loading="lazy" />
-            <p class="fc-caption">First contact — approaching the vehicle at the start of the stop.</p>
-          </div>
-          <div class="fc-slide fc-big">
-            <img src="assets/p4-dialogue.jpg" alt="NextGen Badge — branching dialogue choice UI in VR" loading="lazy" />
-            <p class="fc-caption">Branching dialogue lets trainees choose how to respond in the moment.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-  </main>
-
-  <!-- ===== REFERENCES ===== -->
-  <section class="references">
-    <span class="eyebrow">TESTIMONIALS</span>
-    <h2 class="section-heading">References</h2>
-    <div class="ref-grid">
-      <blockquote class="ref-card">
-        <p class="ref-quote">“Sriraj has a sharp eye for visual systems and detail.”</p>
-        <cite class="ref-by">Jill Stein, Luxury Fashion Consultant, Vogue</cite>
-      </blockquote>
-      <blockquote class="ref-card">
-        <p class="ref-quote">“He connects design decisions to real business problems.”</p>
-        <cite class="ref-by">Mohamed Hussain, Head of Business, Alien Design</cite>
-      </blockquote>
-      <blockquote class="ref-card">
-        <p class="ref-quote">“Sriraj pushes technology without compromising usability.”</p>
-        <cite class="ref-by">Calvin Stanley, Technical Director of Video systems, ASU</cite>
-      </blockquote>
+<section class="section" aria-labelledby="cases-title" style="padding-top:0">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 class="h1" id="cases-title" data-appear>Selected cases</h2>
+      <a class="btn-link" href="/projects/" data-appear="sm">All Projects</a>
     </div>
-  </section>
-
-  <!-- ===== INTERESTS ===== -->
-  <section class="interests" id="about">
-    <span class="eyebrow">AWAY FROM DESIGN</span>
-    <h2 class="section-heading accent">Coffee, Piano, Tennis…</h2>
-    <div class="interests-copy">
-      <p>I’ve been getting pretty deep into coffee lately—trying different recipes, obsessing over extraction, and learning more about beans than I probably need to. Piano’s been a constant since I was a kid, eventually turning into composing and producing music for short films and music videos on the side.</p>
-      <p>I’ve always been into sports too, especially basketball, but tennis has become a bit of a muse lately. Outside of that, I ride a Bonneville and have a thing for modern classics—the bikes, the design, and the whole aesthetic around them.</p>
+    <div class="cards">
+<a class="card" href="/projects/ar-guided-vascular-access/" data-appear style="--delay:0.0s">
+  <div class="card__media"><img src="/assets/img/card-vascular.webp" alt="AR Guided Vascular Access — On-body AR guidance for safer self-cannulation" width="1400" height="788" class="zoom" loading="lazy" decoding="async"></div>
+  <div class="card__meta"><span class="card__title">AR GUIDED VASCULAR ACCESS</span><span class="card__year">2026</span></div>
+</a>
+<a class="card has-alt" href="/projects/ar-journalism-mati-greece-fire/" data-appear style="--delay:0.08s">
+  <div class="card__media"><img src="/assets/img/card-journalism.webp" alt="AR Journalism App — Mati Greece Fire" width="402" height="418" class="zoom" loading="lazy" decoding="async"><img src="/assets/img/card-journalism-hover.webp" alt="" class="alt" loading="lazy" decoding="async"></div>
+  <div class="card__meta"><span class="card__title">AR JOURNALISM APP</span><span class="card__year">2025</span></div>
+</a>
+<a class="card" href="/projects/virtual-insomnia-patient/" data-appear style="--delay:0.16s">
+  <div class="card__media"><img src="/assets/img/card-insomnia.webp" alt="Virtual Insomnia Patient — VR Therapy Experience" width="1400" height="784" class="zoom" loading="lazy" decoding="async"></div>
+  <div class="card__meta"><span class="card__title">VIRTUAL INSOMNIA PATIENT</span><span class="card__year">2025 – 2026</span></div>
+</a>
+<a class="card" href="/projects/nextgen-badge-vr-police-training/" data-appear style="--delay:0.0s">
+  <div class="card__media"><img src="/assets/img/card-nextgen.webp" alt="NextGen Badge — VR Police Training Simulation" width="1400" height="626" class="zoom" loading="lazy" decoding="async"></div>
+  <div class="card__meta"><span class="card__title">NEXTGEN BADGE</span><span class="card__year">2024 – 2025</span></div>
+</a>
+<a class="card" href="/projects/nyc-subway-app/" data-appear style="--delay:0.08s">
+  <div class="card__media"><img src="/assets/img/card-nyc.webp" alt="New York City Subway App — AR-powered spatial wayfinding" width="943" height="1291" class="zoom" loading="lazy" decoding="async"></div>
+  <div class="card__meta"><span class="card__title">NYC SUBWAY APP</span><span class="card__year">2021</span></div>
+</a>
+<a class="card" href="/projects/dell-supply-chain-management/" data-appear style="--delay:0.16s">
+  <div class="card__media"><img src="/assets/img/card-dell.webp" alt="DELL SCM — Management Tools for Global High Efficiency" width="1018" height="790" class="zoom" loading="lazy" decoding="async"></div>
+  <div class="card__meta"><span class="card__title">DELL SUPPLY CHAIN MANAGEMENT</span><span class="card__year">2021</span></div>
+</a>
     </div>
-    <div class="interest-grid">
-      <figure class="interest-card"><img src="assets/coffee.jpg" alt="Iced coffee" loading="lazy" /><figcaption><strong>Coffee</strong><span>Tryout new coffee recipes</span></figcaption></figure>
-      <figure class="interest-card"><img src="assets/piano.jpg" alt="Piano keyboard" loading="lazy" /><figcaption><strong>Piano</strong><span>Music Production &amp; Synth</span></figcaption></figure>
-      <figure class="interest-card"><img src="assets/motorcycle.jpg" alt="Royal Enfield motorcycle" loading="lazy" /><figcaption><strong>Motorcycle</strong><span>Royal Enfield Int 650</span></figcaption></figure>
-      <figure class="interest-card"><img src="assets/tennis.jpg" alt="Tennis racket and shoes on court" loading="lazy" /><figcaption><strong>Tennis</strong><span>Fan of Carlos Alcaraz</span></figcaption></figure>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="expertise-title">
+  <div class="wrap split">
+    <div class="head sticky">
+      <p class="label" data-appear>Expertise</p>
+      <h2 class="h1" id="expertise-title" data-appear>What I do.</h2>
     </div>
-  </section>
-
-  <!-- ===== FOOTER / CONTACT ===== -->
-  <footer class="footer" id="contact">
-    <span class="footer-eyebrow">EMAIL ME</span>
-    <button class="footer-email" id="copyEmail" data-email="sriraj1997@gmail.com">SRIRAJ1997@GMAIL.COM</button>
-    <span class="footer-copy-hint" id="copyHint">CLICK TO COPY</span>
-    <a class="footer-resume" href="https://drive.google.com/uc?export=download&id=1I-_ddWc3faunND-kMBUzSVeTYpj6YwRU" target="_blank" rel="noopener">Download Resume</a>
-    <nav class="footer-socials">
-      <a href="https://www.linkedin.com/in/sriraj-rajkumar" target="_blank" rel="noopener">LINKEDIN</a>
-      <a href="https://www.instagram.com/xr_explorer" target="_blank" rel="noopener">INSTAGRAM</a>
-      <a href="https://www.behance.net/Sriraj07" target="_blank" rel="noopener">BEHANCE</a>
-      <a href="https://www.medium.com/@sriraj1997" target="_blank" rel="noopener">MEDIUM</a>
-      <a href="https://www.x.com/sriraj167" target="_blank" rel="noopener">X</a>
-    </nav>
-    <small class="footer-note">© 2026 Sriraj Rajkumar. All rights reserved.</small>
-  </footer>
-
-  <script src="script.js"></script>
+    <div class="services" data-appear>
+<div class="svc">
+  <button class="svc__btn" type="button" aria-expanded="false" aria-controls="svc-0">
+    <span class="svc__num">01</span><span class="svc__title">AR Experiences</span><span class="svc__plus" aria-hidden="true"></span>
+  </button>
+  <div class="svc__panel" id="svc-0" role="region"><div><p class="body-m">On-body and in-world AR — from guided vascular access to AR journalism and subway wayfinding — designed to put the right information exactly where it’s needed.</p></div></div>
+</div>
+<div class="svc">
+  <button class="svc__btn" type="button" aria-expanded="false" aria-controls="svc-1">
+    <span class="svc__num">02</span><span class="svc__title">VR Experiences</span><span class="svc__plus" aria-hidden="true"></span>
+  </button>
+  <div class="svc__panel" id="svc-1" role="region"><div><p class="body-m">Scenario-driven VR for therapy and police training — spatial interaction, realistic 3D environments and real-time decision-making.</p></div></div>
+</div>
+<div class="svc">
+  <button class="svc__btn" type="button" aria-expanded="false" aria-controls="svc-2">
+    <span class="svc__num">03</span><span class="svc__title">Multimodal Interaction</span><span class="svc__plus" aria-hidden="true"></span>
+  </button>
+  <div class="svc__panel" id="svc-2" role="region"><div><p class="body-m">Designing for presence, movement and perception — spatial audio, motion and interaction working together, not just what someone sees on a screen.</p></div></div>
+</div>
+<div class="svc">
+  <button class="svc__btn" type="button" aria-expanded="false" aria-controls="svc-3">
+    <span class="svc__num">04</span><span class="svc__title">UX/UI</span><span class="svc__plus" aria-hidden="true"></span>
+  </button>
+  <div class="svc__panel" id="svc-3" role="region"><div><p class="body-m">Gen-AI immersive interfaces with measurable outcomes — 65% higher task performance, measured across Gen-AI immersive interfaces.</p></div></div>
+</div>
+<div class="svc">
+  <button class="svc__btn" type="button" aria-expanded="false" aria-controls="svc-4">
+    <span class="svc__num">05</span><span class="svc__title">XR Design Systems</span><span class="svc__plus" aria-hidden="true"></span>
+  </button>
+  <div class="svc__panel" id="svc-4" role="region"><div><p class="body-m">Scalable XR component systems and structured documentation — enabling 50% faster component development and saving 6 hrs/week in sprint planning.</p></div></div>
+</div>
+    </div>
+  </div>
+  <div class="cursor-img" aria-hidden="true"><div class="cursor-img__track"><img src="/assets/img/cursor-1.webp" alt="" loading="lazy"><img src="/assets/img/cursor-2.webp" alt="" loading="lazy"><img src="/assets/img/cursor-3.webp" alt="" loading="lazy"><img src="/assets/img/cursor-4.webp" alt="" loading="lazy"><img src="/assets/img/cursor-5.webp" alt="" loading="lazy"></div></div>
+</section>
+<section class="cta" aria-label="Contact">
+  <div class="cta__photo"><img src="/assets/img/cta-portrait.webp" alt="Portrait of Sriraj Rajkumar" width="900" height="1350" loading="lazy" decoding="async"></div>
+  <a class="cta__text" href="/contact/" data-appear><span>Let's </span><span>work </span><span>together</span></a>
+  <div class="pill" aria-hidden="true">Get in touch <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></div>
+</section>
+</main>
+<footer class="footer">
+  <div class="footer__inner">
+    <div class="footer__brand">
+      <a class="logo" href="/">Sriraj.®</a>
+      <p class="footer__copy body-s">© 2026 Sriraj Rajkumar. USA.</p>
+    </div>
+    <div class="footer__right">
+      <nav class="footer__links" aria-label="Footer"><a class="mlink" href="/about/"><span>About</span><span aria-hidden="true">About</span></a><a class="mlink" href="/projects/"><span>Projects</span><span aria-hidden="true">Projects</span></a><a class="mlink" href="/contact/"><span>Contact</span><span aria-hidden="true">Contact</span></a></nav>
+      <div class="footer__social"><a class="mlink" href="https://www.x.com/sriraj167" target="_blank" rel="noopener"><span>X</span><span aria-hidden="true">X</span></a><a class="mlink" href="https://www.behance.net/Sriraj07" target="_blank" rel="noopener"><span>Be</span><span aria-hidden="true">Be</span></a><a class="mlink" href="https://www.linkedin.com/in/sriraj-rajkumar" target="_blank" rel="noopener"><span>LINKEDIN</span><span aria-hidden="true">LINKEDIN</span></a><a class="mlink" href="https://www.instagram.com/xr_explorer" target="_blank" rel="noopener"><span>INSTA</span><span aria-hidden="true">INSTA</span></a></div>
+    </div>
+  </div>
+</footer>
 </body>
 </html>

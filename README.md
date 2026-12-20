@@ -1,78 +1,50 @@
-# Portfolio — Sriraj Rajkumar (2026)
+# srirajportfolio.com
 
-Static site rebuilt from the Figma file **Portfolio - 2026**. Plain HTML/CSS/JS — no build step, no framework. Dark theme by default with a light-mode toggle.
+Portfolio of Sriraj Rajkumar, a product designer specialising in XR.
+It's a static site (plain HTML, CSS and JS) recreated from the Framer design and hosted on GitHub Pages at
+**https://srirajportfolio.com**.
 
 ```
-index.html      markup + all content
-styles.css      layout, type, dark/light themes
-script.js       theme toggle + copy-email
-assets/         project galleries + interest photos
-.nojekyll       tells GitHub Pages to serve files as-is
+index.html                     Home
+about/index.html               About
+projects/index.html            Projects list
+projects/<project>/index.html  One page per project
+contact/index.html             Contact
+404.html                       Not-found page
+assets/css/site.css            All styles (desktop ≥1200px, tablet 810–1199px, phone <810px)
+assets/js/site.js              Interactions (nav, menu, scroll reveals, accordion, cursor effects, counters, form)
+assets/img/                    Images (WebP)
+assets/fonts/                  Neutral Sans (hero name); other fonts load from Google Fonts and Fontshare
+tools/content.py               ALL text and image choices live here
+tools/build.py                 Regenerates the HTML pages from content.py
+CNAME / .nojekyll              GitHub Pages settings, so leave them as they are
 ```
 
-## Change the content (no coding needed)
+## Changing content
 
-Everything you'd want to change lives in **`index.html`**. Open it in any text
-editor (TextEdit, Notepad, VS Code). There's a step-by-step guide in a comment
-at the very top of that file. In short:
+1. Edit the text in **`tools/content.py`**: projects, experience, stats, hobbies, education, links and so on.
+2. Rebuild the pages:
+   ```bash
+   python3 tools/build.py
+   ```
+3. Commit the changed files and push. GitHub Pages republishes in a minute or two.
 
-| To change… | Do this |
-|---|---|
-| Any wording (titles, paragraphs, stats, quotes) | Type over the text that sits **between `>` and `<`**. |
-| A photo | Drop your image into the **`assets`** folder using the **same file name** (e.g. `coffee.jpg`) and same type (`.jpg`/`.png`). |
-| Your email | Edit it in the footer in **two** spots: the visible text and `data-email="..."`. |
-| Social links | Put your profile URL inside `href="#"` in the footer (e.g. `href="https://linkedin.com/in/you"`). |
-| Your name / brand | Edit the `SRIRAJ RAJKUMAR` text in the nav and the `© 2026 …` line in the footer. |
+To change an image, put a `.webp` file in `assets/img/` and reference its name (without `.webp`) in `content.py`.
+Images about 1400–2000px wide look sharp and stay small.
 
-Save the file and refresh the browser — that's it. You never need to touch
-`styles.css` or `script.js` unless you want to change colours or layout.
+You can also edit the generated `.html` files directly for a one-off fix, but the next run of `build.py` overwrites those edits.
 
-## Preview locally
-
-Open `index.html` directly, or run a local server (better for fonts/clipboard):
+## Previewing locally
 
 ```bash
 python3 -m http.server 8000
-# then visit http://localhost:8000
 ```
-
-## Hosting on GitHub Pages (free)
-
-This is set up for a **user site** at `https://<username>.github.io/`.
-
-1. Create a **public** repo named **exactly** `<your-username>.github.io`
-   (e.g. `janedoe.github.io`). The name must match your username or it becomes a
-   project site at a `/repo/` sub-path instead.
-2. Push this folder to the repo's default branch:
-   ```bash
-   git remote add origin https://github.com/<username>/<username>.github.io.git
-   git branch -M main
-   git push -u origin main
-   ```
-3. In the repo: **Settings → Pages → Build and deployment**
-   → Source: **Deploy from a branch** → Branch: **main** / **/(root)** → **Save**.
-4. Wait ~1–10 min. Site goes live at `https://<username>.github.io/`.
-
-`.nojekyll` is already included so GitHub serves the raw files without Jekyll.
-
-### Project site instead?
-If you host this under an existing repo (e.g. `github.com/<username>/portfolio`),
-the URL becomes `https://<username>.github.io/portfolio/`. All asset paths here
-are **relative**, so it works at either location with no changes.
-
-## Hero 3D scene (Spline)
-
-The hero currently shows an animated CSS fallback. To use the real Spline scene:
-
-1. Open the community scene and duplicate it to your account:
-   https://app.spline.design/community/file/173ec89d-5781-4972-88dc-641e8e72ff35
-2. In Spline: **Export → Viewer / Code** and copy the `.splinecode` URL.
-3. In `index.html`, uncomment the two `spline-viewer` lines in the hero and paste
-   your URL into the `url` attribute.
+Then open http://localhost:8000. Use a local server rather than opening the file directly, because the pages use root paths such as `/assets/...`.
 
 ## Notes
 
-- Project image galleries are rendered exports from the Figma design (they scroll
-  horizontally on small screens). Swap the files in `assets/` to update them, or
-  ask to rebuild them as fully interactive carousels.
-- Contact email and social links: update in `index.html` (`#contact` footer).
+- **Contact form:** GitHub Pages can't receive form submissions, so the form opens the visitor's email app with the message filled in.
+  To receive submissions directly, point the form at a service such as Formspree.
+- **Neutral Sans** (the large hero name) is self-hosted from the Framer project. Check that its licence allows self-hosting.
+  Every other font (Switzer, Schibsted Grotesk, Chivo Mono, Inter) is free to use and loads from Google Fonts or Fontshare.
+- Animations honour the visitor's "reduce motion" setting.
